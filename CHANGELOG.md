@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Event AP: Add `ap-definition-nl` to TypeTechniek
+- Basisregistratie Impl: Classes Geboorte and Overlijden with attribute datum, and relationships Persoon -- heeftGeboorte --> Geboorte and Persoon -- heeftOverlijden --> Overlijden
+- Basisregistratie Impl: Superclasses of MaterieelMensgemaaktDing (MaterieelDing, MensgemaaktDing), MaterieelObject (MaterieelDing) and Classificatie (Toekenning)
 
 ### Changed
 
@@ -47,7 +49,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Basisregistratie Impl: Add missing dot at end of sentences
 - Basisregistratie Impl: Replace http://schema.org with https://schema.org
 - Basisregistratie Impl: Remove empty `ap-usage-note` values
+- Basisregistratie Impl: Fix URIs of MaterieelObject, SymbolischObject, Set, Eenheid, Grootheid and Verwerving.overgedragenVan
+- Basisregistratie Impl: Example Kasteeldomein Rubenskasteel: fix QUDT URIs, GML and dcterms:references
 
 ### Removed
 
 - Vocabulary: empty tags `ap-usageNote-nl`
+- Basisregistratie Impl: Persoon.geboortedatum and Persoon.sterfdatum (replaced by heeftGeboorte and heeftOverlijden)
+- Basisregistratie Impl: Duplicate attribute Agent.heeft (the relationship Agent -- heeft --> Recht stays)
