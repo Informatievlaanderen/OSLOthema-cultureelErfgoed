@@ -51,9 +51,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Basisregistratie Impl: Remove empty `ap-usage-note` values
 - Basisregistratie Impl: Fix URIs of MaterieelObject, SymbolischObject, Set, Eenheid, Grootheid and Verwerving.overgedragenVan
 - Basisregistratie Impl: Example Kasteeldomein Rubenskasteel: fix QUDT URIs, GML and dcterms:references
+- Basisregistratie Impl: Add missing tags `baseURI`, `ap-label-nl` and `package`
+- Basisregistratie Impl: Examples Reynaert de Vos: use key Identificator.toegekendDoorString
 
 ### Removed
 
 - Vocabulary: empty tags `ap-usageNote-nl`
 - Basisregistratie Impl: Persoon.geboortedatum and Persoon.sterfdatum (replaced by heeftGeboorte and heeftOverlijden)
 - Basisregistratie Impl: Duplicate attribute Agent.heeft (the relationship Agent -- heeft --> Recht stays)
+- Basisregistratie Impl: Package Test

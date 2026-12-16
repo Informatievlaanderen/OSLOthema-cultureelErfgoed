@@ -98,7 +98,7 @@
                                 "@value": "https://dbpedia.org/page/Antwerp",
                                 "@type": "xsd:anyURI"
                             },
-                            "Identificator.toegekendDoor (string)": "dbpedia"
+                            "Identificator.toegekendDoorString": "dbpedia"
                         },
                         {
                             "@type": "Identificator",
@@ -106,7 +106,7 @@
                                 "@value": "http://wikidata.org/wiki/Q12892",
                                 "@type": "xsd:anyURI"
                             },
-                            "Identificator.toegekendDoor (string)": "wikidata"
+                            "Identificator.toegekendDoorString": "wikidata"
                         }
                     ]
                 }
