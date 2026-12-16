@@ -99,7 +99,6 @@
                         "@type": "skos:Concept"
                     }
                 },
-                {},
                 {
                     "@type": "MensgemaaktObject",
                     "@id": "https://stad.gent/id/mensgemaaktobject/530010145",

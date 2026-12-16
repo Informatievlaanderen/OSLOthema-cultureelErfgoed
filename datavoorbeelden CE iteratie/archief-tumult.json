@@ -126,8 +126,7 @@
             ],
             "rico:directlyIncludes": [
                 "https://hdl.handle.net/10796/b2fe256d-dc91-4e4d-816d-de6fb472dd25",
-                "https://hdl.handle.net/10796/3c95e451-569d-431d-b76b-0cd0a977546f",
-                ""
+                "https://hdl.handle.net/10796/3c95e451-569d-431d-b76b-0cd0a977546f"
             ],
             "rico:conditionsOfAccess": {
                 "@value": "raadpleegbaar",
@@ -196,7 +195,6 @@
                 "@language": "nl"
             }
         },
-        {},
         {
             "@id": "_:ORG001",
             "@type": "rico:Agent",

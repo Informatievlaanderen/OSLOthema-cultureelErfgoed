@@ -53,6 +53,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Basisregistratie Impl: Example Kasteeldomein Rubenskasteel: fix QUDT URIs, GML and dcterms:references
 - Basisregistratie Impl: Add missing tags `baseURI`, `ap-label-nl` and `package`
 - Basisregistratie Impl: Examples Reynaert de Vos: use key Identificator.toegekendDoorString
+- Basisregistratie Impl: Examples: remove empty objects and values, add missing prefixes `rico` and `xsd`, use http:// for QUDT URI
 
 ### Removed
 

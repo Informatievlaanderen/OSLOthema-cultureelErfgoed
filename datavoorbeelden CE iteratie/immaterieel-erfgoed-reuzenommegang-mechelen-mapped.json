@@ -2,7 +2,8 @@
     "@context": [
         "https://data.vlaanderen.be/doc/implementatiemodel/cultureel-erfgoed-basisregistratie/ontwerpstandaard/2025-01-20/context/cultureel-erfgoed-basisregistratie.jsonld",
         {
-            "skos": "http://www.w3.org/2004/02/skos/core#"
+            "skos": "http://www.w3.org/2004/02/skos/core#",
+            "xsd": "http://www.w3.org/2001/XMLSchema#"
         }
     ],
     "@graph": [

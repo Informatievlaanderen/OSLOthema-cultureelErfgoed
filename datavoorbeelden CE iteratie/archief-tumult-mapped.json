@@ -4,6 +4,7 @@
         {
             "rico-rst": "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#",
             "skos": "http://www.w3.org/2004/02/skos/core#",
+            "rico": "https://www.ica.org/standards/RiC/ontology#",
             "Activiteit.rol": {
                 "@reverse": "Rol.activiteit"
             }
@@ -152,7 +153,7 @@
                         "@type": "Eenheid"
                     },
                     "Dimensie.type": {
-                        "@id": "https://qudt.org/vocab/quantitykind/Length",
+                        "@id": "http://qudt.org/vocab/quantitykind/Length",
                         "@type": "Grootheid"
                     }
                 },
@@ -255,8 +256,7 @@
             ],
             "Set.heeftLid": [
                 "https://hdl.handle.net/10796/b2fe256d-dc91-4e4d-816d-de6fb472dd25",
-                "https://hdl.handle.net/10796/3c95e451-569d-431d-b76b-0cd0a977546f",
-                ""
+                "https://hdl.handle.net/10796/3c95e451-569d-431d-b76b-0cd0a977546f"
             ],
             "InformatieObject.isOnderworpenAan": {
                 "@type": "Recht",
