@@ -4,7 +4,8 @@
         {
             "skos": "http://www.w3.org/2004/02/skos/core#",
             "dcterms": "http://purl.org/dc/terms/",
-            "persoon": "https://data.vlaanderen.be/ns/persoon#"
+            "persoon": "https://data.vlaanderen.be/ns/persoon#",
+            "geosparql": "http://www.opengis.net/ont/geosparql#"
         }
     ],
     "@graph": [
@@ -34,7 +35,9 @@
                 "https://example.com/bewaringstoetstandtype/Bewaard",
                 "https://example.com/erfgoedwaarde/Aanwezig"
             ],
-            "dcterms:references": "https://beeldbank.onroerenderfgoed.be/images/437233",
+            "dcterms:references": {
+                "@id": "https://beeldbank.onroerenderfgoed.be/images/437233"
+            },
             "MensgemaaktObject.permanenteLocatie": [
                 {
                     "@id": "https://data.vlaanderen.be/id/adres/800682",
@@ -43,8 +46,8 @@
                 {
                     "@type": "Geometrie",
                     "Geometrie.gml": {
-                        "@value": "<gml:MultiPolygon srsName=\"http:\\//www.opengis.net/def/crs/EPSG/0/31370 srsDimension=\"2\"><gml:coordinates>...</gml:coordinates></gml:Multipolygon>",
-                        "@type": "geosparql:gmlliteral"
+                        "@value": "<gml:MultiPolygon srsName=\"http://www.opengis.net/def/crs/EPSG/0/31370\" srsDimension=\"2\"><gml:coordinates>...</gml:coordinates></gml:MultiPolygon>",
+                        "@type": "geosparql:gmlLiteral"
                     }
                 }
             ],
@@ -61,12 +64,12 @@
             "MaterieelDing.dimensie": {
                 "@type": "Dimensie",
                 "Dimensie.type": {
-                    "@id": "https://qudt.org/vocab/quantitykind/Area",
+                    "@id": "http://qudt.org/vocab/quantitykind/Area",
                     "@type": "Grootheid"
                 },
                 "Dimensie.waarde": 276594,
                 "Dimensie.eenheid": {
-                    "@id": "https://qudt.org/vocab/unit/M2",
+                    "@id": "http://qudt.org/vocab/unit/M2",
                     "@type": "Eenheid"
                 }
             },
@@ -112,12 +115,7 @@
                         "https://id.erfgoed.net/personen/7004"
                     ],
                     "Classificatie.getypeerdeEntiteit": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/134157"
-                },
-                {},
-                {},
-                {},
-                {},
-                {}
+                }
             ],
             "MaterieelDing.bestaatUit": [
                 "https://inventaris.onroerenderfgoed.be/aanduidingsobjecten/114748",
