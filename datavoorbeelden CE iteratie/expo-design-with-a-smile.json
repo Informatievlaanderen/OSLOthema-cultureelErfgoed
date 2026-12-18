@@ -31,9 +31,9 @@
             ],
             "Gebeurtenis.tijd": {
                 "@type": "Periode",
-                "Periode.inEDTF": {
+                "Periode.inEdtf": {
                     "@value": "2008-07-11/2008-10-12",
-                    "@type": "EDTF"
+                    "@type": "Edtf"
                 }
             },
             "Gebeurtenis.plaats": {
@@ -74,9 +74,9 @@
                             }
                         ],
                         "Gebeurtenis.tijd": {
-                            "Periode.inEDTF": {
-                                "@value": "..2008",
-                                "@type": "EDTF"
+                            "Periode.inEdtf": {
+                                "@value": "../2008",
+                                "@type": "Edtf"
                             },
                             "@type": "Periode"
                         },
@@ -122,9 +122,9 @@
                             }
                         ],
                         "Gebeurtenis.tijd": {
-                            "Periode.inEDTF": {
-                                "@value": "..2008",
-                                "@type": "EDTF"
+                            "Periode.inEdtf": {
+                                "@value": "../2008",
+                                "@type": "Edtf"
                             },
                             "@type": "Periode"
                         },

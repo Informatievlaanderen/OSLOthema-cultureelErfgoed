@@ -36,7 +36,7 @@
                         },
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "/1549"
+                            "Periode.inEdtf": "/1549"
                         },
                         "Gebeurtenis.plaats": {
                             "@type": "Plaats",
@@ -63,7 +63,7 @@
                         },
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "2013"
+                            "Periode.inEdtf": "2013"
                         },
                         "Gebeurtenis.plaats": {
                             "@type": "Plaats",
@@ -87,7 +87,7 @@
                         "@type": "Creatie",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "2013"
+                            "Periode.inEdtf": "2013"
                         },
                         "Gebeurtenis.plaats": {
                             "@type": "Plaats",
@@ -119,7 +119,7 @@
                         "@type": "Creatie",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "/2013"
+                            "Periode.inEdtf": "/2013"
                         },
                         "Gebeurtenis.plaats": {
                             "@type": "Plaats",
@@ -149,7 +149,7 @@
                         "@type": "Creatie",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "2013"
+                            "Periode.inEdtf": "2013"
                         },
                         "Gebeurtenis.plaats": {
                             "@type": "Plaats",
@@ -211,9 +211,9 @@
                 },
                 "Gebeurtenis.tijd": {
                     "@type": "Periode",
-                    "Periode.inEDTF": {
+                    "Periode.inEdtf": {
                         "@value": "/1549",
-                        "@type": "EDTF"
+                        "@type": "Edtf"
                     }
                 }
             },
@@ -254,9 +254,9 @@
                 },
                 "Gebeurtenis.tijd": {
                     "@type": "Periode",
-                    "Periode.inEDTF": {
+                    "Periode.inEdtf": {
                         "@value": "/1549",
-                        "@type": "EDTF"
+                        "@type": "Edtf"
                     }
                 }
             },
@@ -282,7 +282,7 @@
             },
             "Gebeurtenis.tijd": {
                 "@type": "Periode",
-                "Periode.inEDTF": "2013"
+                "Periode.inEdtf": "2013"
             },
             "Gebeurtenis.plaats": {
                 "@type": "Plaats",

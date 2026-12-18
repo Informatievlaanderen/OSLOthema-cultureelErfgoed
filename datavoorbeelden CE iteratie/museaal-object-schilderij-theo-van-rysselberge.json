@@ -164,7 +164,7 @@
                         }
                     ],
                     "Gebeurtenis.tijd": {
-                        "Periode.inEDTF": "1886",
+                        "Periode.inEdtf": "1886",
                         "@type": "Periode"
                     },
                     "Gebeurtenis.plaats": {
@@ -238,7 +238,7 @@
                     ],
                     "Gebeurtenis.tijd": {
                         "@type": "Periode",
-                        "Periode.inEDTF": "1979"
+                        "Periode.inEdtf": "1979"
                     },
                     "Verwerving.overgedragenVan": [
                         {

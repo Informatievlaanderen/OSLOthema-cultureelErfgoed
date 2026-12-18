@@ -53,7 +53,7 @@
                     },
                     "Gebeurtenis.tijd": {
                         "@type": "Moment",
-                        "Moment.inEDTF": {
+                        "Moment.inEdtf": {
                             "@value": "1964/2018",
                             "@type": "http://id.loc.gov/datatypes/edtf/EDTF"
                         }
@@ -112,7 +112,7 @@
                     "@type": "Verwerving",
                     "Gebeurtenis.tijd": {
                         "@type": "Moment",
-                        "Moment.inEDTF": {
+                        "Moment.inEdtf": {
                             "@value": "2023/2024",
                             "@type": "http://id.loc.gov/datatypes/edtf/EDTF"
                         }
@@ -284,7 +284,7 @@
                     "Activiteit.uitgevoerdDoor": "_:ORG002",
                     "Gebeurtenis.tijd": {
                         "@type": "Moment",
-                        "Moment.inEDTF": {
+                        "Moment.inEdtf": {
                             "@value": "1969",
                             "@type": "http://id.loc.gov/datatypes/edtf/EDTF"
                         }
@@ -338,7 +338,7 @@
                     "Activiteit.uitgevoerdDoor": "_:ORG002",
                     "Gebeurtenis.tijd": {
                         "@type": "Moment",
-                        "Moment.inEDTF": {
+                        "Moment.inEdtf": {
                             "@value": "1971/1975",
                             "@type": "http://id.loc.gov/datatypes/edtf/EDTF"
                         }

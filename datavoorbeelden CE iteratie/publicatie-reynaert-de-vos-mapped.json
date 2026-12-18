@@ -80,9 +80,9 @@
                 ],
                 "Gebeurtenis.tijd": {
                     "@type": "Periode",
-                    "Periode.inEDTF": {
-                        "@value": "1713-1717",
-                        "@type": "EDTF"
+                    "Periode.inEdtf": {
+                        "@value": "1713/1717",
+                        "@type": "Edtf"
                     }
                 },
                 "Gebeurtenis.plaats": {
@@ -212,9 +212,9 @@
                         },
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": {
-                                "@value": "1713-1717",
-                                "@type": "EDTF"
+                            "Periode.inEdtf": {
+                                "@value": "1713/1717",
+                                "@type": "Edtf"
                             }
                         }
                     },
@@ -273,9 +273,9 @@
                         },
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": {
-                                "@value": "1713-1717",
-                                "@type": "EDTF"
+                            "Periode.inEdtf": {
+                                "@value": "1713/1717",
+                                "@type": "Edtf"
                             }
                         }
                     },

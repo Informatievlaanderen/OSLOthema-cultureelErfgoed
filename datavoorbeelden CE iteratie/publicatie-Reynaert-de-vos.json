@@ -82,7 +82,7 @@
                 ],
                 "Gebeurtenis.tijd": {
                     "@type": "Periode",
-                    "Periode.inEDTF": "1713-1717"
+                    "Periode.inEdtf": "1713/1717"
                 },
                 "Gebeurtenis.plaats": {
                     "@id": "https://anet.be/record/stcvopac/a::91.493.2000",

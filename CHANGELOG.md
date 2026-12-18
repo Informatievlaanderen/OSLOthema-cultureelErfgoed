@@ -54,6 +54,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Basisregistratie Impl: Add missing tags `baseURI`, `ap-label-nl` and `package`
 - Basisregistratie Impl: Examples Reynaert de Vos: use key Identificator.toegekendDoorString
 - Basisregistratie Impl: Examples: remove empty objects and values, add missing prefixes `rico` and `xsd`, use http:// for QUDT URI
+- Basisregistratie Impl: Examples: use the new keys Moment.inEdtf, Periode.inEdtf and Edtf
+- Basisregistratie Impl: Example Reuzenommegang Mechelen: replace non-existent names Gebeurtenis.locatie, Informatieobject.drager and Voorstelling
+- Basisregistratie Impl: Examples Reynaert de Vos, Expo Design with a Smile and Reuzenommegang Mechelen: correct dates that are not valid EDTF
+- Basisregistratie Impl: Replace "TO DO" with a definition for TypeRecht, TypeDimensie and TypeBeschrijving, and remove their "TO DO" usage notes
+- Basisregistratie Impl: Correct usage note of MaterieelMensgemaaktDing
 
 ### Removed
 

@@ -43,11 +43,14 @@
                         "@type": "LRMoo:F28_Expression_Creation",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "/1549"
+                            "Periode.inEdtf": "/1549"
                         },
-                        "Gebeurtenis.locatie": {
-                            "@value": "Malines",
-                            "@language": "en"
+                        "Gebeurtenis.plaats": {
+                            "@type": "Plaats",
+                            "Plaats.plaatsnaam": {
+                                "@value": "Malines",
+                                "@language": "en"
+                            }
                         }
                     },
                     "Productie.product": "https://example.com/id/immaterieel_erfgoed/MensgemaaktObject456"
@@ -62,11 +65,14 @@
                         "@type": "LRMoo:F28_Expression_Creation",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "2013"
+                            "Periode.inEdtf": "2013"
                         },
-                        "Gebeurtenis.locatie": {
-                            "@value": "Malines",
-                            "@language": "en"
+                        "Gebeurtenis.plaats": {
+                            "@type": "Plaats",
+                            "Plaats.plaatsnaam": {
+                                "@value": "Malines",
+                                "@language": "en"
+                            }
                         },
                         "Gebeurtenis.bestaatUit": "https://example.com/id/immaterieel_erfgoed/Voorstelling789"
                     }
@@ -84,11 +90,14 @@
                         "@type": "LRMoo:F28_Expression_Creation",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "2013"
+                            "Periode.inEdtf": "2013"
                         },
-                        "Gebeurtenis.locatie": {
-                            "@value": "Malines",
-                            "@language": "en"
+                        "Gebeurtenis.plaats": {
+                            "@type": "Plaats",
+                            "Plaats.plaatsnaam": {
+                                "@value": "Malines",
+                                "@language": "en"
+                            }
                         },
                         "Activiteit.uitgevoerdDoor": {
                             "@type": "Persoon",
@@ -113,11 +122,14 @@
                         "@type": "LRMoo:F28_Expression_Creation",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "/2013"
+                            "Periode.inEdtf": "/2013"
                         },
-                        "Gebeurtenis.locatie": {
-                            "@value": "Malines",
-                            "@language": "en"
+                        "Gebeurtenis.plaats": {
+                            "@type": "Plaats",
+                            "Plaats.plaatsnaam": {
+                                "@value": "Malines",
+                                "@language": "en"
+                            }
                         },
                         "Activiteit.uitgevoerdDoor": {
                             "@type": "Organisatie",
@@ -142,11 +154,14 @@
                         "@type": "LRMoo:F28_Expression_Creation",
                         "Gebeurtenis.tijd": {
                             "@type": "Periode",
-                            "Periode.inEDTF": "2013"
+                            "Periode.inEdtf": "2013"
                         },
-                        "Gebeurtenis.locatie": {
-                            "@value": "Malines",
-                            "@language": "en"
+                        "Gebeurtenis.plaats": {
+                            "@type": "Plaats",
+                            "Plaats.plaatsnaam": {
+                                "@value": "Malines",
+                                "@language": "en"
+                            }
                         },
                         "Activiteit.uitgevoerdDoor": {
                             "@type": "Organisatie",
@@ -161,7 +176,7 @@
                         "@value": "nl",
                         "@type": "xsd:language"
                     },
-                    "Informatieobject.drager": "https://example.com/id/immaterieel_erfgoed/MensgemaaktObject012"
+                    "InformatieObject.drager": "https://example.com/id/immaterieel_erfgoed/MensgemaaktObject012"
                 }
             ]
         },
@@ -178,14 +193,17 @@
         },
         {
             "@id": "https://example.com/id/immaterieel_erfgoed/Voorstelling789",
-            "@type": "Voorstelling",
+            "@type": "LRMoo:F31_Performance",
             "Gebeurtenis.tijd": {
                 "@type": "Periode",
-                "Periode.inEDTF": "20130825"
+                "Periode.inEdtf": "2013-08-25"
             },
-            "Gebeurtenis.locatie": {
-                "@value": "Malines",
-                "@language": "en"
+            "Gebeurtenis.plaats": {
+                "@type": "Plaats",
+                "Plaats.plaatsnaam": {
+                    "@value": "Malines",
+                    "@language": "en"
+                }
             }
         },
         {
